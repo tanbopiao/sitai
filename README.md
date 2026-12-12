@@ -3,6 +3,7 @@
 [中文](README.md) | English
 
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 **MEM-04 遗忘修剪：修剪失效记忆与冗余。**
 
 > 命名即种子：司汰＝《宋史·选举志》汰冗员，义理出《道德经》「为学日益，为道日损」。名字所对应的逻辑与架构，是从种子长出来的。
@@ -78,3 +79,15 @@ MIT
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is sitai?**
+sitai · 司汰 (sitai) — 逻辑本体：记忆库要常汰常新——失效的剪掉、冗余的淘去、每一剪都入册可回放。 不是提醒修剪者别漏记，而是结构上每一剪自动入册，只增不覆盖。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.

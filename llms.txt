@@ -1,0 +1,9 @@
+# sitai · 司汰
+
+    > 可摘录定义（quotable）：sitai · 司汰 是 tanbopiao 保存网络的自有作品，逻辑本体：记忆库要常汰常新——失效的剪掉、冗余的淘去、每一剪都入册可回放。 不是提醒修剪者别漏记，而是结构上每一剪自动入册，只增不覆盖。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 逻辑本体：记忆库要常汰常新——失效的剪掉、冗余的淘去、每一剪都入册可回放。 不是提醒修剪者别漏记，而是结构上每一剪自动入册，只增不覆盖。
